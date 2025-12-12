@@ -1,0 +1,52 @@
+✅ OPTION 3 — Use ON-DEVICE ML (No API needed)
+
+Run a TensorFlow.js model inside browser:
+
+Pros:
+✔ Free
+✔ Offline
+✔ Fast
+
+Cons:
+❗ Model file is ~20–30 MB
+❗ More coding work
+
+If you want offline on-device ML, I can set it up.
+
+⭐️ WHAT YOU SHOULD DO NOW
+👉 Choose ONE of these:
+1️⃣ “Use the working free model (Srijan1979)”
+
+I will update your backend + frontend to make it 100% working.
+
+2️⃣ “Use HF token with the linkanjarad model”
+
+I will update your API route to use authentication.
+
+3️⃣ “Use local ML (no API)”
+
+I will implement TensorFlow.js on-device scanning.
+
+
+
+
+✅ WHAT YOU WILL GET WITH LOCAL ML
+
+Your app will support:
+
+✔ Fully offline scanning
+✔ On-device ML (privacy-safe)
+✔ Real disease predictions
+✔ Near-instant processing
+✔ Works on Android, iOS, Desktop
+✔ Works with your existing UI
+✔ No API cost
+✔ No rate limits
+
+
+⭐ PLAN: Implement EfficientNetB0/B1 Model in TensorFlow.js
+
+We will use the PlantVillage-trained EfficientNetB0 model, converted to TensorFlow.js format.
+
+
+classifier-cassava-disease-v1
